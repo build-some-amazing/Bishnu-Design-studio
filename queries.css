@@ -1,0 +1,519 @@
+/* 1344 px - smaller computer */
+@media (max-width: 84em) {
+  .hero-header {
+    max-width: 120rem;
+    padding: 0.8rem 3.2rem;
+  }
+  .footer-card {
+    max-width: 120rem;
+  }
+  .heading-primary {
+    font-size: 4.4rem;
+  }
+  .heading-secondary {
+    font-size: 3.8rem;
+  }
+  .container {
+    padding: 0 5.9rem;
+  }
+  .contact-section {
+    padding: 9.6rem 0rem 6.4rem;
+  }
+}
+
+/* 1200 px - tabs */
+@media (max-width: 75em) {
+  html {
+    font-size: 56.25%;
+  }
+  .heading-secondary {
+    font-size: 3.6rem;
+  }
+  .heading-tertiary {
+    font-size: 2rem;
+  }
+  .grid {
+    column-gap: 4.8rem;
+    row-gap: 6.4rem;
+  }
+  .referral-percent {
+    font-size: 4.5rem;
+  }
+}
+
+/* 992 px - tabs */
+@media (max-width: 62em) {
+  .hero-header {
+    padding: 0.4rem 1.6rem;
+    gap: 2.4rem;
+    z-index: 100;
+  }
+  .btn-mobile-nav {
+    display: block;
+    position: relative;
+    z-index: 101;
+  }
+  .main-nav-list {
+    flex-direction: column;
+    gap: 4.8rem;
+  }
+  .main-nav {
+    background-color: #21272e;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+    transform: translateX(100%);
+    transition:
+      opacity 0.4s ease,
+      transform 0.4s ease,
+      visibility 0.4s ease;
+  }
+  .nav-open .main-nav {
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+    transform: translateX(0);
+  }
+  .nav-open .icon-mobile-nav[name="close-circle"] {
+    display: block;
+  }
+  .nav-open .icon-mobile-nav[name="menu"] {
+    display: none;
+  }
+  .hero-header.nav-open,
+  .nav-open .hero-header {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  .main-nav-link:link,
+  .main-nav-link:visited {
+    text-decoration: none;
+    font-size: 2.5rem;
+    font-weight: 500;
+    color: #f7f7f8;
+    transition: color 0.25s ease;
+  }
+  html {
+    font-size: 50%;
+  }
+  .grid {
+    column-gap: 4.2rem;
+    row-gap: 4.4rem;
+  }
+  .heading-primary {
+    font-size: 4.2rem;
+  }
+  .project-images {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .process-card-box {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .referral-card {
+    grid-template-columns: 1fr 0.75fr;
+  }
+  .footer-top {
+    gap: 2rem;
+  }
+  .brand-logo--footer {
+    width: 8rem;
+    height: 8rem;
+  }
+}
+
+@media (max-width: 52em) {
+  html {
+    font-size: 43%;
+  }
+  .hero-content {
+    max-width: 60rem;
+    height: auto;
+  }
+  .project-images {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .review-card {
+    flex: 0 0 calc((100% - 4.8rem) / 2);
+  }
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .contact-heading-accent {
+    display: inline; /* stops the span from breaking onto a new line */
+  }
+  .contact-direct {
+    flex-direction: row;
+    max-width: none;
+    gap: 3rem;
+  }
+  .contact-channel {
+    flex: 1;
+  }
+  .contact-lead {
+    max-width: none;
+  }
+  .contact-hours {
+    max-width: none;
+  }
+  .referral-card {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 46em) {
+  /* Global spacing & readable mobile scale (at 43% root, 1rem ≈ 6.9px) */
+  p {
+    font-size: 2.1rem;
+  }
+
+  .container {
+    padding: 0 2.4rem;
+  }
+
+  .heading-primary {
+    font-size: 4.2rem;
+    margin-bottom: 2.4rem;
+  }
+
+  .heading-secondary {
+    font-size: 3.6rem;
+    margin-bottom: 2rem;
+  }
+
+  .heading-tertiary {
+    font-size: 2.4rem;
+  }
+
+  .subheading {
+    font-size: 1.8rem;
+  }
+
+  /* Header & Hero */
+  .hero {
+    min-height: auto;
+    padding: 1.6rem 2rem 4rem;
+    gap: 3.2rem;
+  }
+
+  .hero-header {
+    min-height: 6.4rem;
+    padding: 0.8rem 1.8rem;
+  }
+
+  .sticky .hero-header {
+    top: 1rem;
+    left: 1.6rem;
+    right: 1.6rem;
+  }
+
+  .sticky .hero {
+    padding-top: 11.2rem;
+  }
+
+  .brand-logo {
+    width: 4.8rem;
+    height: 4.8rem;
+  }
+
+  .brand-name {
+    font-size: 1.9rem;
+  }
+
+  .brand-sub {
+    font-size: 1.3rem;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    margin-top: 2rem;
+    margin-left: 0;
+    padding: 2.8rem 2.4rem;
+  }
+
+  .hero-description {
+    font-size: 2.1rem;
+    margin-bottom: 2.4rem;
+  }
+
+  .hero-cta-section {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.2rem;
+  }
+
+  .hero-cta-section .cta-btn:link,
+  .hero-cta-section .cta-btn:visited {
+    width: 100%;
+    font-size: 2rem;
+    padding: 1.6rem 2rem;
+  }
+
+  /* Trust bar */
+  .trust-bar {
+    padding: 2.8rem 2rem;
+  }
+
+  .trust-bar-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .delivered-customers {
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .delivered-text {
+    font-size: 2rem;
+  }
+
+  .justdial-badge {
+    height: 6.4rem;
+  }
+
+  /* Projects, Services, Process */
+  .project-section,
+  .section-services,
+  .reviews-section,
+  .process-section {
+    padding: 6.4rem 0;
+  }
+
+  .project-heading,
+  .reviews-heading {
+    margin-bottom: 3.6rem;
+  }
+
+  .project-images,
+  .services-grid,
+  .process-card-box {
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
+  }
+
+  .project-title {
+    font-size: 2.2rem;
+  }
+
+  .project-location {
+    font-size: 1.8rem;
+  }
+
+  /* Reviews carousel — 1 full card per slide */
+  .review-card {
+    flex: 0 0 100%;
+    padding: 2.8rem 2.4rem;
+  }
+
+  .review-text {
+    font-size: 2rem;
+  }
+
+  .client-name {
+    font-size: 2rem;
+  }
+
+  .client-project {
+    font-size: 1.8rem;
+  }
+
+  .client-location {
+    font-size: 1.6rem;
+  }
+
+  /* Contact section */
+  .contact-section {
+    padding: 6.4rem 2rem 5.6rem;
+  }
+
+  .contact-grid {
+    gap: 4rem;
+  }
+
+  .contact-heading {
+    font-size: 3.8rem;
+  }
+
+  .contact-direct {
+    flex-direction: column;
+    gap: 1.4rem;
+  }
+
+  .contact-channel-label {
+    font-size: 1.6rem;
+  }
+
+  .contact-channel-value {
+    font-size: 2rem;
+  }
+
+  .contact-hours,
+  .contact-hours p {
+    font-size: 1.8rem;
+  }
+
+  .contact-form-wrapper {
+    padding: 2.8rem 2.2rem;
+  }
+
+  .contact-form-header .heading-tertiary {
+    font-size: 2.8rem;
+  }
+
+  .contact-form-header p {
+    font-size: 1.8rem;
+  }
+
+  .contact-form {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .form-group label {
+    font-size: 1.8rem;
+  }
+
+  .form-group input,
+  .form-group select {
+    font-size: 2rem;
+    padding: 1.6rem 1.4rem;
+  }
+
+  .contact-submit {
+    font-size: 2rem;
+    padding: 1.8rem 2.4rem;
+  }
+
+  /* Referral section */
+  .referral-section {
+    padding: 5.6rem 2rem;
+  }
+
+  .referral-card {
+    padding: 3.2rem 2.4rem;
+    gap: 3.2rem;
+  }
+
+  .referral-badge {
+    font-size: 1.5rem;
+  }
+
+  .referral-actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 1.4rem;
+  }
+
+  .referral-btn:link,
+  .referral-btn:visited {
+    width: 100%;
+    justify-content: center;
+    font-size: 2rem;
+    padding: 1.6rem 2rem;
+  }
+
+  .referral-terms {
+    text-align: center;
+    font-size: 1.6rem;
+  }
+
+  .referral-steps-card {
+    padding: 2.4rem 2.2rem;
+  }
+
+  .referral-percent {
+    font-size: 5rem;
+  }
+
+  .referral-stat-label,
+  .referral-steps li {
+    font-size: 1.85rem;
+  }
+
+  /* Footer */
+  .footer-section {
+    padding: 4.8rem 2rem 4rem;
+  }
+
+  .footer-card {
+    padding: 3.2rem 2.4rem 2.4rem;
+    gap: 2.8rem;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 2.4rem;
+  }
+
+  .brand--footer {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .footer-nav-list {
+    justify-content: center;
+    gap: 1.8rem 2.4rem;
+  }
+
+  .footer-nav-link:link,
+  .footer-nav-link:visited,
+  .footer-cta:link,
+  .footer-cta:visited {
+    font-size: 1.9rem;
+  }
+
+  .footer-meta {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-contact {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.4rem;
+  }
+
+  .footer-meta-link:link,
+  .footer-meta-link:visited,
+  .footer-meta-item {
+    font-size: 1.85rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-copy,
+  .footer-tagline {
+    font-size: 1.65rem;
+  }
+
+  /* Floating WhatsApp button */
+  .whatsapp-float:link,
+  .whatsapp-float:visited {
+    right: 2rem;
+    bottom: 2rem;
+    width: 6.8rem;
+    height: 6.8rem;
+    font-size: 3.4rem;
+  }
+}

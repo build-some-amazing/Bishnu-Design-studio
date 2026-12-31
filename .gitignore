@@ -1,0 +1,14 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Unused large original source images (keep optimized .webp + favicons in git)
+resources/Gemini_Generated_Image_*.png
+resources/hero.png
+resources/card.jpg
+resources/hero-dark.jpg
+resources/just-dial rating.png
+resources/justdial-rating.png
+resources/logo.png
+resources/logo-trimmed.png
